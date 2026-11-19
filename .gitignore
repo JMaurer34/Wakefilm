@@ -1,0 +1,10 @@
+__pycache__/
+models/
+vo_in/
+out/stills/
+out/*.mp4
+out/*.log
+out/*-parts.txt
+out/film-premaster.wav
+.DS_Store
+deliver/Wake-Film-Final.mp4

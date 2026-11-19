@@ -1,0 +1,176 @@
+1
+00:00:05,200 --> 00:00:10,275
+Every week, your business produces thousands of signals, across all departments and systems.
+
+2
+00:00:10,295 --> 00:00:12,158
+Each one is telling you something.
+
+3
+00:00:12,428 --> 00:00:17,219
+But only about one in ten of them ever make it into a decision. The rest go dark.
+
+4
+00:00:17,539 --> 00:00:19,692
+And that's exactly where the trouble starts.
+
+5
+00:00:20,312 --> 00:00:25,377
+Because the problems that cost you the most often don't live in any one place or system.
+
+6
+00:00:25,397 --> 00:00:27,168
+They live in the space between.
+
+7
+00:00:27,588 --> 00:00:30,392
+Here's how it can play out with a single customer.
+
+8
+00:00:30,412 --> 00:00:34,290
+Small changes start to surface, in different corners of the business.
+
+9
+00:00:34,310 --> 00:00:35,250
+Nothing dramatic.
+
+10
+00:00:35,470 --> 00:00:39,505
+Each team sees its own piece. And on its own? It looks harmless.
+
+11
+00:00:39,775 --> 00:00:45,025
+But put the pieces together... and it adds up to a significant loss. One nobody saw coming.
+
+12
+00:00:45,945 --> 00:00:47,105
+And that's just one.
+
+13
+00:00:47,125 --> 00:00:51,473
+Right now, hundreds more are compounding in areas all across the business.
+
+14
+00:00:51,493 --> 00:00:53,657
+And most of them, no one is watching.
+
+15
+00:00:53,927 --> 00:00:57,494
+By the time any of it shows up in a report, it's already cost you.
+
+16
+00:00:57,864 --> 00:01:07,776
+To catch it all, someone would have to read every system, connect all signals across each team, and play out individual scenarios against ranked priorities
+
+17
+00:01:07,796 --> 00:01:08,737
+24 hours a day.
+
+18
+00:01:09,057 --> 00:01:13,497
+The data already exists. Most of it just isn't connected or utilized.
+
+19
+00:01:14,317 --> 00:01:16,289
+That's the gap Wake was built to close.
+
+20
+00:01:17,109 --> 00:01:19,067
+Wake is operational intelligence.
+
+21
+00:01:19,087 --> 00:01:24,103
+It plugs into the systems and tools you already use, and reads every signal together
+
+22
+00:01:24,123 --> 00:01:27,100
+around the clock, including the spaces in between.
+
+23
+00:01:27,820 --> 00:01:28,915
+Here's how it thinks.
+
+24
+00:01:29,035 --> 00:01:34,141
+It learns what normal looks like for your business, so the moment something drifts, it notices.
+
+25
+00:01:34,311 --> 00:01:39,430
+It follows the thread across teams to the real cause, works out what's at stake, and ranks it.
+
+26
+00:01:39,600 --> 00:01:43,457
+Then it puts it in front of the person who can fix it — with a clear next step.
+
+27
+00:01:44,177 --> 00:01:47,026
+Let's look at an example — this one relating to labor.
+
+28
+00:01:47,146 --> 00:01:53,539
+Wake flagged it in the first week, and traces it to the root cause, influencing the proper response and action.
+
+29
+00:01:53,559 --> 00:01:57,526
+The person who owns it gets the whole story, plus exactly what to do.
+
+30
+00:01:57,846 --> 00:02:03,071
+Your finance and operations leads start their week the same way, with the proper information.
+
+31
+00:02:03,391 --> 00:02:07,461
+And for any additional guidance or context along the way? Just ask.
+
+32
+00:02:10,481 --> 00:02:15,761
+Wake lives right where the work happens. Inside your company, with the people building it every day.
+
+33
+00:02:16,181 --> 00:02:23,480
+And if you're responsible for more than one company, Wake Pro connects them all, so you can see your entire portfolio in one place.
+
+34
+00:02:24,300 --> 00:02:30,176
+Instead of a fraction of the picture, you see all of it — and problems are now caught in days, not quarters.
+
+35
+00:02:30,496 --> 00:02:34,480
+Every team works from the same picture, and every action has an owner.
+
+36
+00:02:34,900 --> 00:02:36,872
+There's no extra dashboard to learn.
+
+37
+00:02:36,892 --> 00:02:41,853
+Wake works inside the tools your team already knows — and makes every one of them smarter.
+
+38
+00:02:42,673 --> 00:02:44,958
+There are a few ways to explore Wake today.
+
+39
+00:02:45,278 --> 00:02:51,949
+The Wake Experience is a hands-on demo, where you can see Wake in action within a simulated company environment.
+
+40
+00:02:52,269 --> 00:02:56,318
+Our team is around to answer your questions, and guide you through the process.
+
+41
+00:02:56,638 --> 00:03:02,189
+And our Founding Partner Program is your opportunity to implement Wake ahead of the commercial launch.
+
+42
+00:03:03,209 --> 00:03:07,222
+Contact your local Wake rep for further information on this program,
+
+43
+00:03:07,242 --> 00:03:10,959
+or inquire directly through our website for first-time clients.
+
+44
+00:03:11,379 --> 00:03:13,100
+We look forward to working with you.
+

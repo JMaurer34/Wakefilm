@@ -1,0 +1,5 @@
+numpy
+scipy
+soundfile
+playwright        # uses Chromium: python3 -m playwright install chromium
+kokoro-onnx       # only for the AI stand-in voice (narrate.py without --human)
