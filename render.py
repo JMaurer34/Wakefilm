@@ -2,12 +2,14 @@
 python3 render.py                      full render -> out/film-silent.mp4
 python3 render.py --stills 12.5 40 ... PNG stills -> out/stills/
 python3 render.py --range 100 120      render only that span -> out/range.mp4
+SPEED=1.1 python3 render.py ...       play everything 10% faster (times are output times)
 """
 import json, os, pathlib, subprocess, sys
 from playwright.sync_api import sync_playwright
 HERE = pathlib.Path(__file__).resolve().parent; SRC = (HERE / "film.html").as_uri(); OUT = HERE / "out"; OUT.mkdir(exist_ok=True)
 FPS, W, H = 30, 1920, 1080
-TOTAL = json.loads((OUT / "vo" / "timing.json").read_text())["total"]
+SPEED = float(os.environ.get("SPEED", "1"))   # playback speed: 1.1 plays the whole film 10% faster
+TOTAL = json.loads((OUT / "vo" / "timing.json").read_text())["total"] / SPEED
 ENC = ["-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS)]
 def page_ctx(p):
     exe = "/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") else None
@@ -34,7 +36,7 @@ def render(a, z, name):
         for i, (c0, c1) in enumerate(chunks):
             tmp, fin = OUT / f"{pre}-part{i:02d}.tmp.mp4", OUT / f"{pre}-part{i:02d}.mp4"
             ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-", *ENC, str(tmp)], stdin=subprocess.PIPE)
-            for f in range(round(c0 * FPS), round(c1 * FPS)): pg.evaluate(f"seek({f / FPS})"); ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
+            for f in range(round(c0 * FPS), round(c1 * FPS)): pg.evaluate(f"seek({f / FPS * SPEED})"); ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
             ff.stdin.close()
             if ff.wait() != 0 or errs: sys.exit(f"chunk {i} failed {errs}")
             tmp.rename(fin); parts.append(fin); print(f"chunk {i+1}/{len(chunks)}", flush=True)

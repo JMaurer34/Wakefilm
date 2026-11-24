@@ -8,3 +8,5 @@ out/*-parts.txt
 out/film-premaster.wav
 .DS_Store
 deliver/Wake-Film-Final.mp4
+out/_stretched.wav
+out/final-mix.wav

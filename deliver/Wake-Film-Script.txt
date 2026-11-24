@@ -8,76 +8,76 @@ Recording notes
 - Leave a second of silence before and after each line. Timing doesn't need to match: the film re-times itself to you.
 - 'lives' in s1 rhymes with 'gives'.
 
-Title (music only, about 5 seconds): the Wake mark, Operational intelligence, A Bliztic Group company
+Title (music only, about 4.5 seconds): the Wake mark, Operational intelligence, A Bliztic Group company
 
 OPENING
-  o1  [0:05.2]  Every week, your business produces thousands of signals, across all departments
+  o1  [0:04.8]  Every week, your business produces thousands of signals, across all departments
                  and systems. Each one is telling you something.
-  o2  [0:12.4]  But only about one in ten of them ever make it into a decision. The rest go
+  o2  [0:11.3]  But only about one in ten of them ever make it into a decision. The rest go
                  dark.
-  o3  [0:17.5]  And that's exactly where the trouble starts.
+  o3  [0:15.9]  And that's exactly where the trouble starts.
 
 THE PROBLEM
-  p1  [0:20.3]  Because the problems that cost you the most often don't live in any one place or
+  p1  [0:18.5]  Because the problems that cost you the most often don't live in any one place or
                  system. They live in the space between.
-  p2  [0:27.6]  Here's how it can play out with a single customer. Small changes start to
+  p2  [0:25.1]  Here's how it can play out with a single customer. Small changes start to
                  surface, in different corners of the business. Nothing dramatic.
-  p3  [0:35.5]  Each team sees its own piece. And on its own? It looks harmless.
-  p4  [0:39.8]  But put the pieces together... and it adds up to a significant loss. One nobody
+  p3  [0:32.3]  Each team sees its own piece. And on its own? It looks harmless.
+  p4  [0:36.2]  But put the pieces together... and it adds up to a significant loss. One nobody
                  saw coming.
-  p5  [0:45.9]  And that's just one. Right now, hundreds more are compounding in areas all
+  p5  [0:41.8]  And that's just one. Right now, hundreds more are compounding in areas all
                  across the business. And most of them, no one is watching.
-  p6  [0:53.9]  By the time any of it shows up in a report, it's already cost you.
-  p6b [0:57.9]  To catch it all, someone would have to read every system, connect all signals
+  p6  [0:49.0]  By the time any of it shows up in a report, it's already cost you.
+  p6b [0:52.7]  To catch it all, someone would have to read every system, connect all signals
                  across each team, and play out individual scenarios against ranked priorities —
                  24 hours a day.
-  p7  [1:09.1]  The data already exists. Most of it just isn't connected or utilized.
+  p7  [1:02.9]  The data already exists. Most of it just isn't connected or utilized.
 
 MEET WAKE
-  w1  [1:14.3]  That's the gap Wake was built to close.
-  w2  [1:17.1]  Wake is operational intelligence. It plugs into the systems and tools you
+  w1  [1:07.6]  That's the gap Wake was built to close.
+  w2  [1:10.1]  Wake is operational intelligence. It plugs into the systems and tools you
                  already use, and reads every signal together — around the clock, including the
                  spaces in between.
 
 HOW IT THINKS
-  k1  [1:27.8]  Here's how it thinks.
-  k2  [1:29.0]  It learns what normal looks like for your business, so the moment something
+  k1  [1:19.9]  Here's how it thinks.
+  k2  [1:21.0]  It learns what normal looks like for your business, so the moment something
                  drifts, it notices.
-  k3  [1:34.3]  It follows the thread across teams to the real cause, works out what's at stake,
+  k3  [1:25.8]  It follows the thread across teams to the real cause, works out what's at stake,
                  and ranks it.
-  k4  [1:39.6]  Then it puts it in front of the person who can fix it — with a clear next step.
+  k4  [1:30.7]  Then it puts it in front of the person who can fix it — with a clear next step.
 
 THE PRODUCT
-  d1  [1:44.2]  Let's look at an example — this one relating to labor.
-  d2  [1:47.1]  Wake flagged it in the first week, and traces it to the root cause, influencing
+  d1  [1:34.8]  Let's look at an example — this one relating to labor.
+  d2  [1:37.4]  Wake flagged it in the first week, and traces it to the root cause, influencing
                  the proper response and action. The person who owns it gets the whole story,
                  plus exactly what to do.
-  d3  [1:57.8]  Your finance and operations leads start their week the same way, with the proper
+  d3  [1:47.1]  Your finance and operations leads start their week the same way, with the proper
                  information.
-  d4  [2:03.4]  And for any additional guidance or context along the way? Just ask.
+  d4  [1:52.2]  And for any additional guidance or context along the way? Just ask.
 
 YOUR COMPANY, OR A WHOLE PORTFOLIO
-  s1  [2:10.5]  Wake lives right where the work happens. Inside your company, with the people
+  s1  [1:58.7]  Wake lives right where the work happens. Inside your company, with the people
                  building it every day.
-  s2  [2:16.2]  And if you're responsible for more than one company, Wake Pro connects them all,
+  s2  [2:03.9]  And if you're responsible for more than one company, Wake Pro connects them all,
                  so you can see your entire portfolio in one place.
 
 WHAT CHANGES
-  v1  [2:24.3]  Instead of a fraction of the picture, you see all of it — and problems are now
+  v1  [2:11.2]  Instead of a fraction of the picture, you see all of it — and problems are now
                  caught in days, not quarters.
-  v1b [2:30.5]  Every team works from the same picture, and every action has an owner.
-  v2  [2:34.9]  There's no extra dashboard to learn. Wake works inside the tools your team
+  v1b [2:16.9]  Every team works from the same picture, and every action has an owner.
+  v2  [2:20.9]  There's no extra dashboard to learn. Wake works inside the tools your team
                  already knows — and makes every one of them smarter.
 
 NEXT STEPS
-  n1  [2:42.7]  There are a few ways to explore Wake today.
-  n2  [2:45.3]  The Wake Experience is a hands-on demo, where you can see Wake in action within
+  n1  [2:28.0]  There are a few ways to explore Wake today.
+  n2  [2:30.3]  The Wake Experience is a hands-on demo, where you can see Wake in action within
                  a simulated company environment.
-  n3  [2:52.3]  Our team is around to answer your questions, and guide you through the process.
-  n4  [2:56.6]  And our Founding Partner Program is your opportunity to implement Wake ahead of
+  n3  [2:36.7]  Our team is around to answer your questions, and guide you through the process.
+  n4  [2:40.6]  And our Founding Partner Program is your opportunity to implement Wake ahead of
                  the commercial launch.
 
 CLOSE
-  c1  [3:03.2]  Contact your local Wake rep for further information on this program, or inquire
+  c1  [2:46.6]  Contact your local Wake rep for further information on this program, or inquire
                  directly through our website for first-time clients.
-  c2  [3:11.4]  We look forward to working with you.
+  c2  [2:54.0]  We look forward to working with you.

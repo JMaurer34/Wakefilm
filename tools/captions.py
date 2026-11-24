@@ -1,8 +1,8 @@
 """Rebuild deliver/Wake-Film-Captions.srt and the timestamps in deliver/Wake-Film-Script.txt
-from out/vo/timing.json. Run after narrate.py:  python3 tools/captions.py"""
-import json, re, textwrap, pathlib
+from out/vo/timing.json (or another timing file). Run after narrate.py:  python3 tools/captions.py [timing.json]"""
+import json, re, sys, textwrap, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-T = json.load(open(ROOT / 'out/vo/timing.json'))
+T = json.load(open(sys.argv[1] if len(sys.argv) > 1 else ROOT / 'out/vo/timing.json'))
 
 def ts(t):
     ms = round(t * 1000); return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
