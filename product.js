@@ -48,7 +48,7 @@ BUILDERS.push(() => {
   const dp = AP.ins.querySelector('#apDo');
   AP.steps = ['Approve the open shift lead hire', 'Cross-train two operators for second shift', 'Review overtime approvals weekly'].map((s, i) => mk(dp, 'stp', `<span class="c">${CHK}</span><span>${s}</span>`, `top:${78 + i * 86}px`));
   AP.stepC = AP.steps.map(s => s.querySelector('.c'));
-  AP.owner = mk(dp, '', `<div style="display:flex;align-items:center;gap:14px"><div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#bcdcff,#7c5cff);display:grid;place-items:center;font:700 17px FD;color:#10173a">PS</div><div><div style="font:600 20px FS">Priya Shah</div><div class="mono" style="font-size:11px;margin-top:3px;color:#8e89a8">Operations lead · notified 7:02 AM</div></div></div>`, 'position:absolute;left:30px;bottom:28px');
+  AP.owner = mk(dp, '', `<div style="display:flex;align-items:center;gap:14px"><div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#bcdcff,#7c5cff);display:grid;place-items:center;font:700 17px FD;color:#10173a">AW</div><div><div style="font:600 20px FS">Alex Wilson</div><div class="mono" style="font-size:11px;margin-top:3px;color:#8e89a8">Operations lead · notified 7:02 AM</div></div></div>`, 'position:absolute;left:30px;bottom:28px');
   const tl = AP.ins.querySelector('#apTl');
   AP.tlBar = mk(tl, '', `${Array.from({ length: 8 }, (_, i) => `<div style="position:absolute;left:${i * 162}px;top:0;width:1px;height:16px;background:#3a3650"></div><div class="mono" style="position:absolute;left:${i * 162 - 30}px;top:26px;width:60px;text-align:center;font-size:12px;color:#77728f">Week ${i + 1}</div>`).join('')}
       <div id="tlW" style="position:absolute;left:-12px;top:-12px;width:24px;height:24px;border-radius:50%;background:#8b6cff;box-shadow:0 0 22px #8b6cff"></div><div class="mono" style="position:absolute;left:-10px;top:-46px;color:#c4b5ff;white-space:nowrap;font-size:13px">Wake flags it</div>
@@ -58,7 +58,7 @@ BUILDERS.push(() => {
   const BR = [
     { r: 'Sales', who: 'Dana Ruiz', role: 'Account owner', c: DEPTS[0].c, it: [['At risk', 'Halvorsen Supply, $412K a year'], ['Opportunity', 'Two accounts ready to expand'], ['Watch', 'Quote win rate down 6 points']] },
     { r: 'Finance', who: 'Marcus Lee', role: 'Controller', c: DEPTS[1].c, it: [['Cash', '$680K stuck past 60 days'], ['At risk', 'Halvorsen paying 11 days late'], ['Watch', 'Freight costs up 12% this month']] },
-    { r: 'Operations', who: 'Priya Shah', role: 'Operations lead', c: DEPTS[2].c, it: [['Cost', 'Overtime ahead of volume at Mesa'], ['At risk', 'Two late deliveries to Halvorsen'], ['Watch', 'Supplier lead times up 6 days']] },
+    { r: 'Operations', who: 'Alex Wilson', role: 'Operations lead', c: DEPTS[2].c, it: [['Cost', 'Overtime ahead of volume at Mesa'], ['At risk', 'Two late deliveries to Halvorsen'], ['Watch', 'Supplier lead times up 6 days']] },
   ];
   AP.briefs = BR.map(b => mk(ap, 'e pane brief', `<div style="position:absolute;left:30px;top:32px;display:flex;align-items:center;gap:10px"><span style="width:11px;height:11px;border-radius:50%;background:${b.c};box-shadow:0 0 10px ${b.c}"></span><span class="mono" style="font-size:13px;color:#cfc9e6">Monday brief · ${b.r}</span></div>
       <div style="position:absolute;left:30px;top:70px;font:600 30px FS;letter-spacing:-.01em">${b.who}</div><div class="mono" style="position:absolute;left:30px;top:112px;font-size:12px;color:#8e89a8">${b.role}</div>

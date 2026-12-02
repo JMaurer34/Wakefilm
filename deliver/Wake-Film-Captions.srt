@@ -1,176 +1,176 @@
 1
-00:00:04,764 --> 00:00:09,191
+00:00:04,990 --> 00:00:09,623
 Every week, your business produces thousands of signals, across all departments and systems.
 
 2
-00:00:09,211 --> 00:00:10,835
+00:00:09,643 --> 00:00:11,342
 Each one is telling you something.
 
 3
-00:00:11,309 --> 00:00:15,535
+00:00:11,848 --> 00:00:16,266
 But only about one in ten of them ever make it into a decision. The rest go dark.
 
 4
-00:00:15,945 --> 00:00:18,080
+00:00:16,705 --> 00:00:18,932
 And that's exactly where the trouble starts.
 
 5
-00:00:18,491 --> 00:00:22,753
+00:00:19,371 --> 00:00:23,831
 Because the problems that cost you the most often don't live in any one place or system.
 
 6
-00:00:22,773 --> 00:00:24,262
+00:00:23,851 --> 00:00:25,409
 They live in the space between.
 
 7
-00:00:25,136 --> 00:00:27,439
+00:00:26,333 --> 00:00:28,743
 Here's how it can play out with a single customer.
 
 8
-00:00:27,459 --> 00:00:30,645
+00:00:28,763 --> 00:00:32,097
 Small changes start to surface, in different corners of the business.
 
 9
-00:00:30,665 --> 00:00:31,435
+00:00:32,117 --> 00:00:32,923
 Nothing dramatic.
 
 10
-00:00:32,309 --> 00:00:35,680
+00:00:33,848 --> 00:00:37,370
 Each team sees its own piece. And on its own? It looks harmless.
 
 11
-00:00:36,218 --> 00:00:41,398
+00:00:37,943 --> 00:00:43,361
 But put the pieces together... and it adds up to a significant loss. One nobody saw coming.
 
 12
-00:00:41,764 --> 00:00:42,675
+00:00:43,752 --> 00:00:44,706
 And that's just one.
 
 13
-00:00:42,695 --> 00:00:46,121
+00:00:44,726 --> 00:00:48,311
 Right now, hundreds more are compounding in areas all across the business.
 
 14
-00:00:46,141 --> 00:00:47,844
+00:00:48,331 --> 00:00:50,113
 And most of them, no one is watching.
 
 15
-00:00:49,045 --> 00:00:52,162
+00:00:51,381 --> 00:00:54,637
 By the time any of it shows up in a report, it's already cost you.
 
 16
-00:00:52,673 --> 00:01:00,460
+00:00:55,181 --> 00:01:03,332
 To catch it all, someone would have to read every system, connect all signals across each team, and play out individual scenarios against ranked priorities
 
 17
-00:01:00,480 --> 00:01:01,216
+00:01:03,352 --> 00:01:04,123
 24 hours a day.
 
 18
-00:01:02,855 --> 00:01:06,644
+00:01:05,848 --> 00:01:09,809
 The data already exists. Most of it just isn't connected or utilized.
 
 19
-00:01:07,582 --> 00:01:09,607
+00:01:10,800 --> 00:01:12,913
 That's the gap Wake was built to close.
 
 20
-00:01:10,136 --> 00:01:11,776
+00:01:13,476 --> 00:01:15,193
 Wake is operational intelligence.
 
 21
-00:01:11,796 --> 00:01:16,001
+00:01:15,213 --> 00:01:19,615
 It plugs into the systems and tools you already use, and reads every signal together
 
 22
-00:01:16,021 --> 00:01:18,516
+00:01:19,635 --> 00:01:22,247
 around the clock, including the spaces in between.
 
 23
-00:01:19,855 --> 00:01:20,725
+00:01:23,657 --> 00:01:24,561
 Here's how it thinks.
 
 24
-00:01:21,009 --> 00:01:25,425
+00:01:24,867 --> 00:01:29,485
 It learns what normal looks like for your business, so the moment something drifts, it notices.
 
 25
-00:01:25,818 --> 00:01:30,225
+00:01:29,905 --> 00:01:34,513
 It follows the thread across teams to the real cause, works out what's at stake, and ranks it.
 
 26
-00:01:30,682 --> 00:01:33,944
+00:01:35,000 --> 00:01:38,409
 Then it puts it in front of the person who can fix it — with a clear next step.
 
 27
-00:01:34,764 --> 00:01:37,007
+00:01:39,276 --> 00:01:41,618
 Let's look at an example — this one relating to labor.
 
 28
-00:01:37,400 --> 00:01:42,779
+00:01:42,038 --> 00:01:47,668
 Wake flagged it in the first week, and traces it to the root cause, influencing the proper response and action.
 
 29
-00:01:42,799 --> 00:01:46,135
+00:01:47,688 --> 00:01:51,180
 The person who owns it gets the whole story, plus exactly what to do.
 
 30
-00:01:47,127 --> 00:01:51,071
+00:01:52,229 --> 00:01:56,351
 Your finance and operations leads start their week the same way, with the proper information.
 
 31
-00:01:52,236 --> 00:01:55,435
+00:01:57,581 --> 00:02:00,923
 And for any additional guidance or context along the way? Just ask.
 
 32
-00:01:58,682 --> 00:02:03,325
+00:02:04,333 --> 00:02:09,190
 Wake lives right where the work happens. Inside your company, with the people building it every day.
 
 33
-00:02:03,873 --> 00:02:10,153
+00:02:09,771 --> 00:02:16,342
 And if you're responsible for more than one company, Wake Pro connects them all, so you can see your entire portfolio in one place.
 
 34
-00:02:11,227 --> 00:02:16,625
+00:02:17,476 --> 00:02:23,123
 Instead of a fraction of the picture, you see all of it — and problems are now caught in days, not quarters.
 
 35
-00:02:16,855 --> 00:02:20,198
+00:02:23,371 --> 00:02:26,866
 Every team works from the same picture, and every action has an owner.
 
 36
-00:02:20,855 --> 00:02:22,640
+00:02:27,562 --> 00:02:29,430
 There's no extra dashboard to learn.
 
 37
-00:02:22,660 --> 00:02:27,153
+00:02:29,450 --> 00:02:34,151
 Wake works inside the tools your team already knows — and makes every one of them smarter.
 
 38
-00:02:27,955 --> 00:02:29,998
+00:02:35,000 --> 00:02:37,132
 There are a few ways to explore Wake today.
 
 39
-00:02:30,309 --> 00:02:35,689
+00:02:37,467 --> 00:02:43,094
 The Wake Experience is a hands-on demo, where you can see Wake in action within a simulated company environment.
 
 40
-00:02:36,673 --> 00:02:40,353
+00:02:44,133 --> 00:02:47,980
 Our team is around to answer your questions, and guide you through the process.
 
 41
-00:02:40,582 --> 00:02:44,689
+00:02:48,229 --> 00:02:52,523
 And our Founding Partner Program is your opportunity to implement Wake ahead of the commercial launch.
 
 42
-00:02:46,582 --> 00:02:49,483
+00:02:54,514 --> 00:02:57,549
 Contact your local Wake rep for further information on this program,
 
 43
-00:02:49,503 --> 00:02:52,189
+00:02:57,569 --> 00:03:00,380
 or inquire directly through our website for first-time clients.
 
 44
-00:02:54,036 --> 00:02:55,471
+00:03:02,324 --> 00:03:03,818
 We look forward to working with you.
 

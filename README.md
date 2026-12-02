@@ -1,6 +1,6 @@
 # Wake product film
 
-The Wake sales film (3:00). It is built entirely in code: every frame is an HTML/CSS/canvas page that is
+The Wake sales film (3:08). It is built entirely in code: every frame is an HTML/CSS/canvas page that is
 seeked to a time and screenshotted, and the score and sound design are synthesised in Python. Nothing is
 edited in a video timeline, so any change is a text edit plus a re-render.
 
@@ -9,14 +9,14 @@ The full-quality master (`deliver/Wake-Film-Final.mp4`) is kept out of git becau
 
 ## The release cut
 
-The release cut uses the **updated human voice-over** and plays **10% faster** than the film's own timeline
-(3:18 → 3:00). Picture and sound are sped up together, so everything stays in sync and the pacing is even throughout.
+The release cut uses the **updated human voice-over** and plays **5% faster** than the film's own timeline
+(3:18 → 3:08). Picture and sound are sped up together, so everything stays in sync and the pacing is even throughout.
 
 - `audio/updated-vo-mix.flac` is the release soundtrack (updated voice-over, score and effects) at the film's
   original 1.0x timing. Each voice line starts where the timeline expects it, so scenes still land on the words.
 - `audio/final-mix.flac` is that soundtrack already sped up and loudness-matched: the exact audio in the master.
-- `tools/build_final.sh` rebuilds the master: it renders the picture with `SPEED=1.1`, time-stretches the
-  soundtrack with pitch kept, and muxes. Try another pace with `SPEED=1.05 tools/build_final.sh`.
+- `tools/build_final.sh` rebuilds the master: it renders the picture with `SPEED=1.05`, time-stretches the
+  soundtrack with pitch kept, and muxes. Try another pace with `SPEED=1.1 tools/build_final.sh`.
 
 The scenes are still timed from the stand-in narration in `out/vo/timing.json`. If a line is re-recorded and its
 length changes a lot, update that line in the timing (or re-voice with `./build.sh --human`) so the picture follows.
@@ -54,7 +54,7 @@ https://github.com/thewh1teagle/kokoro-onnx/releases into a `models/` folder (it
 
 | Job | Command |
 | --- | --- |
-| Rebuild the release cut (updated voice-over, 10% faster) | `tools/build_final.sh` |
+| Rebuild the release cut (updated voice-over, 5% faster) | `tools/build_final.sh` |
 | Rebuild the film with the stand-in narration | `./build.sh` |
 | Change narration and rebuild | edit `script.py`, then `./build.sh --voice` |
 | Swap in a real voice-over | put one file per line in `vo_in/` named by line id (`o1.wav`, `o2.m4a` ... `c2.wav`), then `./build.sh --human` |
@@ -85,7 +85,7 @@ A full render takes roughly 25 minutes on 2 CPU cores (two halves render in para
 | `finale.js` | Days not quarters, shared view, no-extra-dashboard, the three next-step cards, the close. |
 | `bg.js` | The quiet animated backdrop under the second half. |
 | `soundtrack.py` | Voice processing, score, sound effects and the final mix, all cued from `timing.json`. |
-| `render.py` | Renders frames with Playwright and encodes with ffmpeg. `SPEED=1.1` plays the timeline 10% faster (range times are then output times). |
+| `render.py` | Renders frames with Playwright and encodes with ffmpeg. `SPEED=1.05` plays the timeline 5% faster (range times are then output times). |
 | `audio/` | The release soundtrack, at 1.0x (`updated-vo-mix.flac`) and as used in the master (`final-mix.flac`). |
 | `tools/build_final.sh` | Builds the release cut. |
 | `tools/captions.py` | Writes `deliver/Wake-Film-Captions.srt` and updates `deliver/Wake-Film-Script.txt` (pass a timing file to use other timings; the committed captions follow the release cut). |

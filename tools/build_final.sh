@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Builds the release cut: the film's picture played 10% faster, with the updated voice-over mix.
+# Builds the release cut: the film's picture played 5% faster, with the updated voice-over mix.
 #   audio/updated-vo-mix.flac  the mix with the updated (human) voice-over, at the film's original 1.0x timing
-#   SPEED                      playback speed, default 1.1 (10% faster); picture and sound move together
+#   SPEED                      playback speed, default 1.05 (5% faster); picture and sound move together
 # Output: deliver/Wake-Film-Final.mp4
 set -euo pipefail
 cd "$(dirname "$0")/.."
-SPEED="${SPEED:-1.1}"
+SPEED="${SPEED:-1.05}"
 TOTAL=$(python3 -c "import json;print(json.load(open('out/vo/timing.json'))['total']/$SPEED)")
 HALF=$(python3 -c "print(round($TOTAL/2/20)*20)")
 # picture, two halves in parallel
